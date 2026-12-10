@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Peter Mikeska, security research">
+<style>
+.d{font-family:"Archivo Black","Arial Black","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:900}
+.m{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;letter-spacing:.04em}
+</style>
+<rect width="1200" height="400" fill="#1E3AE0"/>
+<g class="m" fill="#F2F4F6">
+  <text x="48" y="52">SECURITY RESEARCH</text>
+  <text x="48" y="74" fill="rgba(242,244,246,.62)">Slovakia</text>
+  <text x="1152" y="52" text-anchor="end">vxjlx.site</text>
+</g>
+<line x1="48" y1="96" x2="1152" y2="96" stroke="rgba(242,244,246,.35)" stroke-width="1"/>
+<g class="m" fill="rgba(242,244,246,.62)" text-anchor="end">
+  <text x="1152" y="138">Sandbox escapes</text>
+  <text x="1152" y="160">Kernel &amp; hypervisor</text>
+  <text x="1152" y="182">Hardware &amp; firmware</text>
+</g>
+<g class="d" fill="#F2F4F6" font-size="178" letter-spacing="-7">
+  <text x="38" y="236">Peter</text>
+  <text x="38" y="398">Mikeska</text>
+</g>
+</svg>
