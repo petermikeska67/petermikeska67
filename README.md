@@ -1,7 +1,7 @@
 <a href="https://www.vxjlx.site">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Peter Mikeska, security research" src="assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/poster-dark.svg">
+    <img alt="Peter Mikeska, security research" src="assets/poster-light.svg" width="100%">
   </picture>
 </a>
 
